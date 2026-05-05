@@ -1,5 +1,5 @@
-# docker-k6-grafana-influxdb
-Demonstrates how to run load tests with K6, Grafana and InfluxDB.
+# k6-docker-grafana-influxdb
+How to run load tests with K6, Grafana and InfluxDB.
 
 # Run Project
 docker-compose up -d influxdb grafana
